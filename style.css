@@ -1,12 +1,12 @@
 :root {
-  --bg: #0b1120;
-  --bg-alt: #0f172a;
-  --card: #131f37;
-  --border: #1e293b;
-  --text: #e2e8f0;
-  --muted: #94a3b8;
-  --accent: #38bdf8;
-  --accent-hover: #0ea5e9;
+  --bg: #ffffff;
+  --bg-alt: #f8fafc;
+  --card: #f1f5f9;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0284c7;
+  --accent-hover: #0369a1;
 }
 
 * {

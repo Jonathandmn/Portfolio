@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonathan — Portfolio BTS SIO | Systèmes, Réseaux & Cybersécurité</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#accueil" class="logo">Jonathan<span>.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#veille">Veille</a></li>
+          <li><a href="#contact" class="btn-nav">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Accueil -->
+  <section id="accueil" class="hero">
+    <div class="container">
+      <span class="badge">BTS SIO • Alternant IT & Cybersécurité</span>
+      <h1>Administration Systèmes, <span>Réseaux</span> &amp; Cybersécurité</h1>
+      <p class="hero-subtitle">
+        Je conçois, déploie et sécurise des infrastructures réseau, des environnements Microsoft 365 et des systèmes de vidéosurveillance IP au quotidien en alternance.
+      </p>
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+        <a href="rapport.html" class="btn btn-secondary">Consulter mon rapport</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="apropos" class="section">
+    <div class="container">
+      <h2 class="section-title">À propos</h2>
+      <div class="about-card">
+        <p>
+          Étudiant en <strong>BTS SIO</strong> et actuellement en <strong>alternance</strong> en administration systèmes, réseaux et cybersécurité, j'interviens sur des projets concrets : segmentation réseau, sécurisation d'environnements cloud, audits d'infrastructures, vidéosurveillance IP et accompagnement à la conformité réglementaire (<strong>NIS 2</strong>).
+        </p>
+        <p>
+          Ce portfolio regroupe mes réalisations professionnelles et académiques dans le cadre de ma formation et de mon évolution vers les métiers de l'infrastructure et de la sécurité informatique.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section id="competences" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Compétences techniques</h2>
+      <div class="grid-4">
+        <div class="skill-card">
+          <h3>Réseaux &amp; Sécurité</h3>
+          <ul>
+            <li>Pare-feu FortiGate</li>
+            <li>Segmentation VLAN</li>
+            <li>Switches administrables (Dahua)</li>
+            <li>TP-Link Omada &amp; Wi-Fi pro</li>
+            <li>Serveur Syslog</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Systèmes &amp; Cloud</h3>
+          <ul>
+            <li>Windows 11</li>
+            <li>Microsoft 365 (Admin &amp; Sécurité)</li>
+            <li>Outlook, Teams &amp; Office</li>
+            <li>Gestion de domaine (Gandi)</li>
+            <li>NAS Synology (QuickConnect)</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Vidéosurveillance IP</h3>
+          <ul>
+            <li>Caméras Axis Communications</li>
+            <li>AXIS Camera Station Edge</li>
+            <li>AXIS IP Utility</li>
+            <li>Genetec (démonstration &amp; config)</li>
+            <li>Caméras PoE &amp; interphonie</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Gouvernance &amp; Conformité</h3>
+          <ul>
+            <li>Directive NIS 2</li>
+            <li>Politique de mots de passe</li>
+            <li>Processus d'onboarding IT</li>
+            <li>Inventaire de parc matériel</li>
+            <li>Documentation technique</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projets" class="section">
+    <div class="container">
+      <h2 class="section-title">Mes Projets</h2>
+      <div class="grid-2">
+
+        <article class="project-card">
+          <div class="project-header">
+            <span class="tag">Réseau</span>
+            <span class="tag tag-cyan">Alternance</span>
+          </div>
+          <h3>Déploiement d'un réseau local segmenté</h3>
+          <p>
+            Mise en place d'une architecture sécurisée autour d'un pare-feu FortiGate et d'un switch Dahua avec isolation des flux via VLAN dédiés : Wi-Fi, caméras IP Axis avec accès distant et NAS Synology.
+          </p>
+          <div class="tech-list">
+            <span>FortiGate</span>
+            <span>Dahua</span>
+            <span>VLAN</span>
+            <span>Axis</span>
+            <span>Synology</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <span class="tag">Cloud</span>
+            <span class="tag tag-cyan">Alternance</span>
+          </div>
+          <h3>Déploiement &amp; sécurisation Microsoft 365</h3>
+          <p>
+            Configuration d'un nouveau tenant Microsoft 365 (Outlook, Teams, suite Office, politiques de sécurité, intégration du nom de domaine via Gandi) et création d'un processus d'onboarding pilote.
+          </p>
+          <div class="tech-list">
+            <span>Microsoft 365</span>
+            <span>Gandi DNS</span>
+            <span>Sécurité</span>
+            <span>Onboarding</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <span class="tag">Audit</span>
+            <span class="tag tag-cyan">Alternance</span>
+          </div>
+          <h3>Audit réseau d'un immeuble de bureaux (5 étages)</h3>
+          <p>
+            Diagnostic sur site d'une infrastructure multi-entreprises (double lien WAN, contrôleur Omada OC200, serveur Syslog) et préparation d'un chiffrage : remise en état baie, Wi-Fi, 7 caméras PoE et interphone vidéo.
+          </p>
+          <div class="tech-list">
+            <span>TP-Link Omada</span>
+            <span>Syslog</span>
+            <span>PoE</span>
+            <span>Audit</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <span class="tag">Cybersécurité</span>
+            <span class="tag tag-cyan">Alternance</span>
+          </div>
+          <h3>Conformité NIS 2 &amp; Gouvernance IT</h3>
+          <p>
+            Élaboration de livrables clients structurés autour de la directive NIS 2, fiche de synthèse, politique de complexité/renouvellement des mots de passe, checklist d'onboarding et inventaire du parc.
+          </p>
+          <div class="tech-list">
+            <span>NIS 2</span>
+            <span>Gouvernance</span>
+            <span>Procédures</span>
+            <span>Excel</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Veille technologique -->
+  <section id="veille" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Veille technologique</h2>
+      <div class="about-card">
+        <h3>Sujet principal : La cybersécurité des PME &amp; la directive NIS 2</h3>
+        <p>
+          Dans le cadre de mon BTS SIO et de mon alternance, je suis l'actualité autour de la <strong>directive européenne NIS 2</strong>, des bonnes pratiques de sécurisation des réseaux d'entreprise (segmentation, pare-feu, gestion des identités Microsoft 365) et de l'évolution de la cybersécurité des systèmes de vidéosurveillance IP.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-box">
+      <h2 class="section-title">Contact</h2>
+      <p>Envie d'échanger sur un projet, une opportunité ou mon parcours en BTS SIO ?</p>
+      <div class="hero-actions">
+        <a href="https://github.com/Jonathandmn" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Mon GitHub</a>
+        <a href="mailto:ton-email@exemple.fr" class="btn btn-secondary">M'envoyer un email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Jonathan — Portfolio BTS SIO. Hébergé sur GitHub Pages.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

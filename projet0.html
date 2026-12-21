@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projet 01 | Infrastructure réseau segmentée - Jonathan DAHMOUN</title>
+
+  <meta name="description" content="Présentation d'un projet d'infrastructure réseau segmentée avec FortiGate, VLAN, équipements réseau et vidéosurveillance IP.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    .project-detail {
+      padding: 90px 0;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--primary);
+      margin-bottom: 35px;
+      font-weight: 600;
+    }
+
+    .detail-header {
+      margin-bottom: 45px;
+    }
+
+    .detail-header h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.2;
+      margin: 20px 0;
+    }
+
+    .detail-header h1 span {
+      color: var(--primary);
+    }
+
+    .detail-intro {
+      color: var(--text-secondary);
+      max-width: 800px;
+    }
+
+    .detail-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      margin-bottom: 25px;
+    }
+
+    .detail-card h2 {
+      color: var(--primary);
+      font-size: 1.35rem;
+      margin-bottom: 20px;
+    }
+
+    .detail-card p {
+      color: var(--text-secondary);
+      margin-bottom: 15px;
+    }
+
+    .detail-card ul {
+      padding-left: 20px;
+      list-style: disc;
+      color: var(--text-secondary);
+    }
+
+    .detail-card li {
+      margin-bottom: 10px;
+    }
+
+    .vlan-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 0.9rem;
+    }
+
+    .vlan-table th,
+    .vlan-table td {
+      padding: 13px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .vlan-table th {
+      color: var(--primary);
+    }
+
+    .vlan-table td {
+      color: var(--text-secondary);
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+    }
+
+    .network-schema {
+      background: #0e1728;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .schema-node {
+      display: inline-block;
+      padding: 13px 20px;
+      margin: 8px;
+      border: 1px solid rgba(56,189,248,0.4);
+      border-radius: 9px;
+      background: rgba(56,189,248,0.08);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .schema-arrow {
+      color: var(--primary);
+      font-size: 1.3rem;
+      margin: 5px;
+    }
+
+    .schema-vlans {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .schema-vlans div {
+      padding: 13px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+
+    .schema-vlans strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: 5px;
+    }
+
+    .notice {
+      border-left: 3px solid var(--primary);
+      padding: 15px 20px;
+      background: rgba(56,189,248,0.06);
+      border-radius: 5px;
+      color: var(--text-secondary);
+      margin-top: 20px;
+    }
+
+    @media(max-width: 600px) {
+      .schema-vlans {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .detail-card {
+        padding: 22px;
+      }
+
+      .vlan-table {
+        font-size: 0.78rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="container nav-content">
+
+    <a href="index.html#accueil" class="logo">
+      JONATHAN<span>.</span>
+    </a>
+
+    <a href="index.html#projets" class="btn btn-secondary">
+      Retour au portfolio
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="project-detail">
+  <div class="container">
+
+    <a href="index.html#projets" class="back-link">
+      ← Retour aux projets
+    </a>
+
+    <div class="detail-header">
+
+      <p class="section-kicker">PROJET 01 / RÉSEAUX & INFRASTRUCTURE</p>
+
+      <h1>
+        Déploiement d'une infrastructure
+        <span>réseau segmentée</span>
+      </h1>
+
+      <p class="detail-intro">
+        Présentation d'un environnement réseau professionnel
+        reposant sur un pare-feu FortiGate, une segmentation
+        VLAN, des équipements réseau et une infrastructure
+        de vidéosurveillance IP.
+      </p>
+
+      <div class="tech-list" style="margin-top:25px;">
+        <span>FortiGate</span>
+        <span>VLAN</span>
+        <span>Dahua</span>
+        <span>Axis</span>
+        <span>Synology</span>
+        <span>Genetec</span>
+      </div>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>01. Contexte du projet</h2>
+
+      <p>
+        Dans le cadre de mon alternance, j'ai participé à des
+        travaux liés à une infrastructure réseau professionnelle
+        comprenant plusieurs catégories d'équipements et
+        différents usages informatiques.
+      </p>
+
+      <p>
+        L'objectif de cette infrastructure est de séparer les
+        différents types de flux réseau afin de faciliter
+        l'administration, d'améliorer la sécurité et de
+        structurer les communications entre les équipements.
+      </p>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>02. Architecture réseau</h2>
+
+      <p>
+        L'infrastructure s'appuie sur un pare-feu FortiGate
+        et une segmentation logique du réseau en six VLAN.
+      </p>
+
+      <div class="network-schema">
+
+        <div class="schema-node">Internet</div>
+
+        <div class="schema-arrow">↓</div>
+
+        <div class="schema-node">Pare-feu FortiGate</div>
+
+        <div class="schema-arrow">↓</div>
+
+        <div class="schema-node">Switches administrables</div>
+
+        <div class="schema-arrow">↓</div>
+
+        <div class="schema-vlans">
+
+          <div>
+            <strong>VLAN 10</strong>
+            Management
+          </div>
+
+          <div>
+            <strong>VLAN 20</strong>
+            Employés
+          </div>
+
+          <div>
+            <strong>VLAN 30</strong>
+            Services
+          </div>
+
+          <div>
+            <strong>VLAN 40</strong>
+            Invités
+          </div>
+
+          <div>
+            <strong>VLAN 50</strong>
+            Caméras
+          </div>
+
+          <div>
+            <strong>VLAN 60</strong>
+            NAS et serveurs
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="notice">
+        Schéma de principe simplifié. Il représente la segmentation
+        logique de l'infrastructure et non un plan de câblage
+        physique exhaustif.
+      </p>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>03. Plan d'adressage IP</h2>
+
+      <p>
+        Chaque VLAN dispose de son propre sous-réseau IPv4
+        afin de distinguer les équipements selon leur fonction.
+      </p>
+
+      <div class="table-wrapper">
+
+        <table class="vlan-table">
+
+          <thead>
+            <tr>
+              <th>VLAN</th>
+              <th>Nom</th>
+              <th>Réseau IP</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>10</td>
+              <td>Management</td>
+              <td>192.168.10.0/24</td>
+            </tr>
+
+            <tr>
+              <td>20</td>
+              <td>Employés</td>
+              <td>192.168.20.0/24</td>
+            </tr>
+
+            <tr>
+              <td>30</td>
+              <td>Services</td>
+              <td>192.168.30.0/24</td>
+            </tr>
+
+            <tr>
+              <td>40</td>
+              <td>Invités</td>
+              <td>192.168.40.0/24</td>
+            </tr>
+
+            <tr>
+              <td>50</td>
+              <td>Caméras</td>
+              <td>192.168.50.0/24</td>
+            </tr>
+
+            <tr>
+              <td>60</td>
+              <td>NAS et serveurs</td>
+              <td>192.168.60.0/24</td>
+            </tr>
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p class="notice">
+        Les plages DHCP, adresses de passerelles et réservations
+        sont à compléter selon la configuration réellement
+        utilisée sur le FortiGate.
+      </p>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>04. Configuration et sécurité FortiGate</h2>
+
+      <p>
+        Le pare-feu FortiGate constitue un élément central
+        de l'infrastructure. Il permet de gérer les interfaces
+        VLAN, le routage inter-VLAN et le filtrage des flux.
+      </p>
+
+      <ul>
+        <li>Segmentation logique des différents réseaux.</li>
+        <li>Gestion des interfaces et passerelles VLAN.</li>
+        <li>Attribution des adresses IP via DHCP selon la configuration.</li>
+        <li>Contrôle des communications entre les différents réseaux.</li>
+        <li>Application de règles de filtrage adaptées aux usages.</li>
+      </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>05. Équipements et services</h2>
+
+      <ul>
+        <li><strong>Dahua :</strong> équipements réseau administrables.</li>
+        <li><strong>Axis :</strong> caméras de vidéosurveillance IP.</li>
+        <li><strong>Synology :</strong> infrastructure de stockage NAS.</li>
+        <li><strong>Genetec Security Center :</strong> gestion centralisée de la vidéosurveillance et des enregistrements.</li>
+      </ul>
+
+      <p>
+        Les enregistrements vidéo sont gérés par Genetec Security
+        Center et utilisent un espace de stockage prévu dans
+        l'infrastructure.
+      </p>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>06. Compétences mobilisées</h2>
+
+      <ul>
+        <li>Compréhension d'une architecture réseau professionnelle.</li>
+        <li>Segmentation réseau par VLAN.</li>
+        <li>Adressage IPv4 et sous-réseaux.</li>
+        <li>Administration et filtrage réseau avec FortiGate.</li>
+        <li>Découverte des équipements réseau administrables.</li>
+        <li>Compréhension des infrastructures de vidéosurveillance IP.</li>
+        <li>Documentation technique.</li>
+      </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+      <h2>07. Bilan du projet</h2>
+
+      <p>
+        Ce projet m'a permis de mieux comprendre l'organisation
+        d'une infrastructure réseau professionnelle et
+        l'importance de la segmentation des flux.
+      </p>
+
+      <p>
+        Il m'a également permis de développer mes connaissances
+        sur les pare-feu, les équipements réseau, la vidéosurveillance
+        IP et les solutions de stockage.
+      </p>
+
+      <p class="notice">
+        Cette présentation décrit les éléments du projet abordés
+        durant mon alternance. Les opérations réalisées personnellement
+        et les configurations effectivement mises en œuvre doivent
+        être distinguées de celles auxquelles j'ai simplement participé.
+      </p>
+
+    </div>
+
+    <div style="text-align:center; margin-top:45px;">
+
+      <a href="index.html#projets" class="btn btn-primary">
+        Retour à mes projets
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>
+      © 2026 Jonathan DAHMOUN. Tous droits réservés.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

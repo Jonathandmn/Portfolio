@@ -4,23 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Jonathan DAHMOUN | Administrateur Systèmes, Réseaux & Cybersécurité</title>
+  <title>Jonathan DAHMOUN | Portfolio IT</title>
 
-  <meta name="description" content="Portfolio professionnel de Jonathan DAHMOUN, étudiant en BTS SIO SISR et alternant en administration systèmes, réseaux et cybersécurité. Découvrez ses projets et compétences.">
+  <meta name="description" content="Portfolio professionnel de Jonathan DAHMOUN, étudiant en BTS SIO SISR et alternant IT spécialisé en systèmes, réseaux et cybersécurité.">
 
   <meta name="author" content="Jonathan DAHMOUN">
-  <meta name="theme-color" content="#0b1120">
+  <meta name="theme-color" content="#0B1120">
+
+  <meta property="og:title" content="Jonathan DAHMOUN | Portfolio IT">
+  <meta property="og:description" content="Administration systèmes, réseaux et cybersécurité.">
+
+  <link rel="canonical" href="https://jonathandmn.github.io/Portfolio/">
 
   <link rel="stylesheet" href="style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
-
-  <!-- NAVIGATION -->
 
 <header class="navbar">
   <div class="container nav-content">
@@ -32,10 +36,10 @@
     <button
       class="menu-toggle"
       id="menu-toggle"
+      type="button"
       aria-label="Ouvrir le menu"
       aria-expanded="false"
       aria-controls="nav-menu"
-      type="button"
     >
       <span></span>
       <span></span>
@@ -47,479 +51,722 @@
         <li><a href="#apropos">À propos</a></li>
         <li><a href="#competences">Compétences</a></li>
         <li><a href="#projets">Projets</a></li>
+        <li><a href="#laboratoire">Laboratoire</a></li>
         <li><a href="#parcours">Parcours</a></li>
         <li><a href="#veille">Veille</a></li>
-        <li><a href="#contact" class="btn-nav">Me contacter</a></li>
+        <li><a href="#contact" class="btn-nav">Contact</a></li>
       </ul>
     </nav>
 
   </div>
 </header>
 
+<main>
+  <!-- HERO -->
+<section id="accueil" class="hero">
+  <div class="container hero-layout">
 
+    <div class="hero-content">
 
-  <main>
+      <p class="section-kicker">BTS SIO SISR · ALTERNANT IT</p>
 
-    <!-- ACCUEIL -->
-    <section id="accueil" class="hero">
-      <div class="container hero-layout">
+      <p class="hero-intro">
+        Bonjour, je suis Jonathan DAHMOUN.
+      </p>
 
-        <div class="hero-content">
+      <h1>
+        Je construis et sécurise
+        <span>les infrastructures informatiques.</span>
+      </h1>
 
-          <span class="badge">
-            BTS SIO SISR · Alternant IT
-          </span>
+      <p class="hero-subtitle">
+        Étudiant en BTS SIO option SISR et alternant dans le domaine
+        informatique, je développe mes compétences en administration
+        systèmes, réseaux et cybersécurité à travers des projets
+        professionnels concrets.
+      </p>
 
-          <p class="hero-intro">
-            Bonjour, je suis Jonathan DAHMOUN.
-          </p>
+      <div class="hero-actions">
 
-          <h1>
-            Je construis et sécurise
-            <span>les infrastructures informatiques.</span>
-          </h1>
+        <a href="#projets" class="btn btn-primary">
+          Découvrir mes projets
+        </a>
 
-          <p class="hero-subtitle">
-            Étudiant en BTS SIO option SISR et alternant en administration
-            systèmes, réseaux et cybersécurité, je participe à des projets
-            concrets autour des infrastructures réseau, du Cloud et de la
-            sécurité informatique.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projets" class="btn btn-primary">
-              Découvrir mes projets
-            </a>
-
-            <a href="CV-Jonathan.pdf"
-               class="btn btn-secondary"
-               target="_blank"
-               rel="noopener noreferrer">
-              Consulter mon CV
-            </a>
-          </div>
-
-          <div class="hero-socials">
-            <a href="https://github.com/Jonathandmn"
-               target="_blank"
-               rel="noopener noreferrer">
-              GitHub ↗
-            </a>
-
-            <a href="https://www.linkedin.com/in/jonathan-dahmoun-04b68a39b"
-               target="_blank"
-               rel="noopener noreferrer">
-              LinkedIn ↗
-            </a>
-          </div>
-
-        </div>
-
-        <div class="hero-panel">
-
-          <div class="terminal-header">
-            <span></span>
-            <span></span>
-            <span></span>
-            <p>profil-technique.sh</p>
-          </div>
-
-          <div class="terminal-content">
-            <p><span class="terminal-green">$</span> whoami</p>
-            <p class="terminal-result">Jonathan DAHMOUN</p>
-
-            <p><span class="terminal-green">$</span> domaine</p>
-            <p class="terminal-result">IT Infrastructure & Security</p>
-
-            <p><span class="terminal-green">$</span> specialites</p>
-            <p class="terminal-result">
-              Réseaux<br>
-              Systèmes<br>
-              Microsoft 365<br>
-              Cybersécurité
-            </p>
-
-            <p><span class="terminal-green">$</span> status</p>
-            <p class="terminal-status">● Alternant IT</p>
-
-            <span class="terminal-cursor">_</span>
-          </div>
-
-        </div>
+        <a href="CV-Jonathan.pdf"
+           class="btn btn-secondary"
+           target="_blank"
+           rel="noopener noreferrer">
+          Consulter mon CV
+        </a>
 
       </div>
-    </section>
 
+      <div class="hero-socials">
 
-    <!-- A PROPOS -->
-    <section id="apropos" class="section">
-      <div class="container">
+        <a href="https://github.com/Jonathandmn"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub ↗
+        </a>
 
-        <p class="section-kicker">01 / PRÉSENTATION</p>
-        <h2 class="section-title">À propos de moi</h2>
-
-        <div class="about-card">
-
-          <p>
-            Je suis étudiant en <strong>BTS Services Informatiques aux
-            Organisations, option SISR</strong>, et actuellement en
-            alternance dans le domaine de l'administration systèmes,
-            réseaux et cybersécurité.
-          </p>
-
-          <p>
-            Au cours de mon expérience professionnelle, je participe à
-            différents projets techniques : segmentation réseau,
-            configuration de pare-feu, sécurisation d'environnements
-            Microsoft 365, audit d'infrastructures et vidéosurveillance IP.
-          </p>
-
-          <p>
-            Je m'intéresse particulièrement à la sécurité des infrastructures,
-            à l'administration réseau et aux nouvelles technologies.
-            Ce portfolio présente mes réalisations, mes compétences et
-            mon évolution professionnelle.
-          </p>
-
-        </div>
+        <a href="https://www.linkedin.com/in/jonathan-dahmoun-04b68a39b"
+           target="_blank"
+           rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
 
       </div>
-    </section>
 
+    </div>
 
-    <!-- COMPETENCES -->
-    <section id="competences" class="section section-alt">
-      <div class="container">
+    <!-- TERMINAL -->
+    <div class="hero-panel">
 
-        <p class="section-kicker">02 / SAVOIR-FAIRE</p>
-        <h2 class="section-title">Mes compétences techniques</h2>
+      <div class="terminal-header">
+        <span></span>
+        <span></span>
+        <span></span>
+        <p>profil-technique.sh</p>
+      </div>
 
-        <p class="section-description">
-          Les technologies et domaines sur lesquels j'ai eu l'occasion
-          de travailler durant ma formation et mon alternance.
+      <div class="terminal-content">
+
+        <p><span class="terminal-green">$</span> whoami</p>
+        <p class="terminal-result">Jonathan DAHMOUN</p>
+
+        <p><span class="terminal-green">$</span> domaine</p>
+        <p class="terminal-result">IT Infrastructure & Security</p>
+
+        <p><span class="terminal-green">$</span> specialites</p>
+
+        <p class="terminal-result">
+          Réseaux & Sécurité<br>
+          Administration systèmes<br>
+          Microsoft 365<br>
+          Vidéosurveillance IP
         </p>
 
-        <div class="grid-4">
+        <p><span class="terminal-green">$</span> formation</p>
+        <p class="terminal-result">BTS SIO - Option SISR</p>
 
-          <article class="skill-card">
-            <h3>Réseaux & Sécurité</h3>
-            <ul>
-              <li>Pare-feu FortiGate</li>
-              <li>Segmentation VLAN</li>
-              <li>Switches administrables Dahua</li>
-              <li>TP-Link Omada</li>
-              <li>Wi-Fi professionnel</li>
-              <li>Serveur Syslog</li>
-            </ul>
-          </article>
+        <p><span class="terminal-green">$</span> status</p>
+        <p class="terminal-status">● Alternant IT</p>
 
-          <article class="skill-card">
-            <h3>Systèmes & Cloud</h3>
-            <ul>
-              <li>Windows 11</li>
-              <li>Administration Microsoft 365</li>
-              <li>Outlook, Teams et Office</li>
-              <li>Gestion DNS et domaine Gandi</li>
-              <li>NAS Synology</li>
-              <li>QuickConnect</li>
-            </ul>
-          </article>
-
-          <article class="skill-card">
-            <h3>Vidéosurveillance IP</h3>
-            <ul>
-              <li>Caméras Axis Communications</li>
-              <li>AXIS Camera Station Edge</li>
-              <li>AXIS IP Utility</li>
-              <li>Genetec</li>
-              <li>Caméras PoE</li>
-              <li>Interphonie vidéo</li>
-            </ul>
-          </article>
-
-          <article class="skill-card">
-            <h3>Gouvernance & Conformité</h3>
-            <ul>
-              <li>Directive NIS 2</li>
-              <li>Politique de mots de passe</li>
-              <li>Procédures d'onboarding</li>
-              <li>Inventaire de parc informatique</li>
-              <li>Documentation technique</li>
-            </ul>
-          </article>
-
-        </div>
+        <span class="terminal-cursor">_</span>
 
       </div>
-    </section>
 
+    </div>
 
-    <!-- PROJETS -->
-    <section id="projets" class="section">
-      <div class="container">
+  </div>
+</section>
 
-        <p class="section-kicker">03 / RÉALISATIONS</p>
-        <h2 class="section-title">Mes projets professionnels</h2>
+<!-- À PROPOS -->
+<section id="apropos" class="section">
+  <div class="container">
 
-        <p class="section-description">
-          Quelques exemples de projets réalisés dans le cadre de mon
-          alternance et de mon parcours en informatique.
-        </p>
+    <p class="section-kicker">01 / PRÉSENTATION</p>
 
-        <div class="grid-2">
+    <h2 class="section-title">À propos de moi</h2>
 
-          <article class="project-card">
+    <p class="section-description">
+      Mon parcours, ma formation et mes objectifs professionnels.
+    </p>
 
-            <div class="project-header">
-              <span class="tag">RÉSEAUX</span>
-              <span class="tag tag-cyan">ALTERNANCE</span>
-            </div>
-
-            <h3>Déploiement d'un réseau local segmenté</h3>
-
-            <p>
-              Mise en place d'une architecture réseau sécurisée autour
-              d'un pare-feu FortiGate et d'un switch Dahua. Séparation
-              des flux à travers plusieurs VLAN dédiés au Wi-Fi,
-              à la vidéosurveillance IP et au NAS Synology.
-            </p>
-
-            <div class="tech-list">
-              <span>FortiGate</span>
-              <span>Dahua</span>
-              <span>VLAN</span>
-              <span>Axis</span>
-              <span>Synology</span>
-            </div>
-
-          </article>
-
-
-          <article class="project-card">
-
-            <div class="project-header">
-              <span class="tag">CLOUD</span>
-              <span class="tag tag-cyan">ALTERNANCE</span>
-            </div>
-
-            <h3>Déploiement et sécurisation Microsoft 365</h3>
-
-            <p>
-              Configuration d'un tenant Microsoft 365 comprenant
-              Outlook, Teams et la suite Office. Intégration du nom
-              de domaine via Gandi, configuration des paramètres
-              de sécurité et préparation d'un processus d'onboarding.
-            </p>
-
-            <div class="tech-list">
-              <span>Microsoft 365</span>
-              <span>Gandi DNS</span>
-              <span>Outlook</span>
-              <span>Teams</span>
-              <span>Sécurité</span>
-            </div>
-
-          </article>
-
-
-          <article class="project-card">
-
-            <div class="project-header">
-              <span class="tag">AUDIT</span>
-              <span class="tag tag-cyan">ALTERNANCE</span>
-            </div>
-
-            <h3>Audit réseau d'un immeuble de bureaux</h3>
-
-            <p>
-              Diagnostic d'une infrastructure informatique répartie
-              sur cinq étages. Analyse du double lien WAN, du contrôleur
-              Omada OC200 et du serveur Syslog. Préparation d'un projet
-              d'amélioration du réseau, du Wi-Fi et de la vidéosurveillance.
-            </p>
-
-            <div class="tech-list">
-              <span>TP-Link Omada</span>
-              <span>Syslog</span>
-              <span>PoE</span>
-              <span>Wi-Fi</span>
-              <span>Audit</span>
-            </div>
-
-          </article>
-
-
-          <article class="project-card">
-
-            <div class="project-header">
-              <span class="tag">CYBERSÉCURITÉ</span>
-              <span class="tag tag-cyan">ALTERNANCE</span>
-            </div>
-
-            <h3>Conformité NIS 2 et gouvernance IT</h3>
-
-            <p>
-              Participation à la préparation de livrables clients
-              autour de la directive NIS 2 : fiches de synthèse,
-              politique de mots de passe, procédures d'onboarding
-              et inventaire du parc informatique.
-            </p>
-
-            <div class="tech-list">
-              <span>NIS 2</span>
-              <span>Gouvernance</span>
-              <span>Procédures</span>
-              <span>Excel</span>
-            </div>
-
-          </article>
-
-        </div>
-
-        <div class="project-more">
-          <a href="Tableau-E4-Jonathan.pdf"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn btn-secondary">
-            Consulter mon tableau de synthèse E4 ↗
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- PARCOURS -->
-    <section id="parcours" class="section section-alt">
-      <div class="container">
-
-        <p class="section-kicker">04 / FORMATION</p>
-        <h2 class="section-title">Mon parcours</h2>
-
-        <div class="timeline">
-
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <span class="tag tag-cyan">FORMATION</span>
-              <h3>BTS Services Informatiques aux Organisations</h3>
-              <p>
-                Option SISR — Solutions d'infrastructure, systèmes et réseaux.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <span class="tag tag-cyan">EXPÉRIENCE PROFESSIONNELLE</span>
-              <h3>Alternance en administration informatique</h3>
-              <p>
-                Participation à des projets d'administration systèmes,
-                réseaux, cybersécurité et gestion des infrastructures IT.
-              </p>
-            </div>
-          </article>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- VEILLE -->
-    <section id="veille" class="section">
-      <div class="container">
-
-        <p class="section-kicker">05 / ACTUALITÉS</p>
-        <h2 class="section-title">Veille technologique</h2>
-
-        <div class="about-card">
-
-          <h3>Cybersécurité des PME et directive NIS 2</h3>
-
-          <p>
-            Ma veille technologique porte principalement sur l'évolution
-            de la cybersécurité des entreprises, notamment les enjeux
-            liés à la directive européenne NIS 2.
-          </p>
-
-          <p>
-            Je m'intéresse également aux bonnes pratiques de sécurisation
-            des réseaux professionnels : segmentation VLAN, configuration
-            des pare-feu, gestion des identités Microsoft 365 et protection
-            des infrastructures de vidéosurveillance IP.
-          </p>
-
-          <p>
-            Cette veille me permet de suivre l'évolution des menaces,
-            des technologies et des pratiques de sécurité informatique.
-          </p>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- CONTACT -->
-    <section id="contact" class="section section-alt">
-      <div class="container contact-box">
-
-        <p class="section-kicker">06 / CONTACT</p>
-        <h2 class="section-title">Travaillons ensemble</h2>
-
-        <p>
-          Une question sur mon parcours, mes projets ou une opportunité
-          professionnelle ? N'hésitez pas à me contacter.
-        </p>
-
-        <div class="hero-actions">
-
-          <a href="mailto:jdahmoun19@gmail.com"
-             class="btn btn-primary">
-            M'envoyer un email
-          </a>
-
-          <a href="https://www.linkedin.com/in/jonathan-dahmoun-04b68a39b"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn btn-secondary">
-            LinkedIn ↗
-          </a>
-
-          <a href="https://github.com/Jonathandmn"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn btn-secondary">
-            GitHub ↗
-          </a>
-
-        </div>
-
-      </div>
-    </section>
-
-  </main>
-
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
+    <div class="about-card">
 
       <p>
-        © 2026 Jonathan DAHMOUN — Portfolio professionnel.
+        Je suis étudiant en <strong>BTS Services Informatiques
+        aux Organisations, option SISR</strong>, spécialisé dans
+        les solutions d'infrastructure, systèmes et réseaux.
       </p>
 
       <p>
-        Hébergé avec GitHub Pages ·
-        <a href="mentions-legales.html">
-          Mentions légales
-        </a>
+        En parallèle de ma formation, j'évolue dans le domaine
+        informatique en alternance. Cette expérience me permet
+        de découvrir les réalités du métier et de participer
+        à différents projets techniques.
+      </p>
+
+      <p>
+        Je travaille notamment sur des sujets liés à l'administration
+        réseau, la segmentation VLAN, les pare-feu, Microsoft 365,
+        la vidéosurveillance IP et la gouvernance informatique.
+      </p>
+
+      <p>
+        Mon objectif est de continuer à développer mes compétences
+        techniques et de construire mon avenir professionnel dans
+        l'administration systèmes, réseaux et la cybersécurité.
       </p>
 
     </div>
-  </footer>
+
+  </div>
+</section>
+<!-- COMPÉTENCES -->
+<section id="competences" class="section section-alt">
+  <div class="container">
+
+    <p class="section-kicker">02 / SAVOIR-FAIRE</p>
+
+    <h2 class="section-title">Mes compétences techniques</h2>
+
+    <p class="section-description">
+      Les technologies et domaines techniques abordés durant
+      ma formation et mon expérience professionnelle.
+    </p>
+
+    <div class="grid-4">
+
+      <article class="skill-card">
+        <h3>Réseaux & Sécurité</h3>
+        <ul>
+          <li>FortiGate</li>
+          <li>Segmentation VLAN</li>
+          <li>Switches administrables Dahua</li>
+          <li>TP-Link Omada</li>
+          <li>Wi-Fi professionnel</li>
+          <li>Serveur Syslog</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <h3>Systèmes & Cloud</h3>
+        <ul>
+          <li>Windows 11</li>
+          <li>Microsoft 365</li>
+          <li>Outlook et Teams</li>
+          <li>Suite Office</li>
+          <li>Gestion DNS et Gandi</li>
+          <li>NAS Synology</li>
+          <li>QuickConnect</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <h3>Vidéosurveillance IP</h3>
+        <ul>
+          <li>Axis Communications</li>
+          <li>AXIS Camera Station Edge</li>
+          <li>AXIS IP Utility</li>
+          <li>Genetec</li>
+          <li>Caméras PoE</li>
+          <li>Interphonie vidéo</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <h3>Gouvernance & Conformité</h3>
+        <ul>
+          <li>Directive NIS 2</li>
+          <li>Politique de mots de passe</li>
+          <li>Procédures d'onboarding</li>
+          <li>Inventaire informatique</li>
+          <li>Documentation technique</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- PROJETS PROFESSIONNELS -->
+<section id="projets" class="section">
+  <div class="container">
+
+    <p class="section-kicker">03 / RÉALISATIONS</p>
+
+    <h2 class="section-title">Mes projets professionnels</h2>
+
+    <p class="section-description">
+      Des projets techniques autour des infrastructures,
+      des réseaux et de la sécurité informatique.
+    </p>
+
+    <div class="grid-2">
+
+      <!-- PROJET 1 -->
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag">RÉSEAUX</span>
+          <span class="tag tag-cyan">ALTERNANCE</span>
+        </div>
+
+        <h3>Déploiement d'un réseau local segmenté</h3>
+
+        <p>
+          Projet d'infrastructure réseau intégrant un pare-feu
+          FortiGate, des équipements Dahua et une segmentation
+          des flux par VLAN. L'environnement comprend également
+          des équipements Axis et un NAS Synology.
+        </p>
+
+        <div class="tech-list">
+          <span>FortiGate</span>
+          <span>Dahua</span>
+          <span>VLAN</span>
+          <span>Axis</span>
+          <span>Synology</span>
+        </div>
+
+      </article>
+
+      <!-- PROJET 2 -->
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag">CLOUD</span>
+          <span class="tag tag-cyan">ALTERNANCE</span>
+        </div>
+
+        <h3>Déploiement et sécurisation Microsoft 365</h3>
+
+        <p>
+          Projet autour de l'environnement Microsoft 365,
+          de la configuration du domaine via Gandi DNS,
+          de l'utilisation d'Outlook et Teams et des bonnes
+          pratiques de sécurité informatique.
+        </p>
+
+        <div class="tech-list">
+          <span>Microsoft 365</span>
+          <span>Gandi DNS</span>
+          <span>Outlook</span>
+          <span>Teams</span>
+          <span>Sécurité</span>
+        </div>
+
+      </article>
+
+      <!-- PROJET 3 -->
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag">AUDIT RÉSEAU</span>
+          <span class="tag tag-cyan">ALTERNANCE</span>
+        </div>
+
+        <h3>Audit réseau d'un immeuble de bureaux</h3>
+
+        <p>
+          Analyse d'une infrastructure réseau comprenant
+          des équipements TP-Link Omada, un contrôleur OC200,
+          des équipements PoE et un environnement Wi-Fi.
+          Étude de la supervision via Syslog.
+        </p>
+
+        <div class="tech-list">
+          <span>TP-Link Omada</span>
+          <span>OC200</span>
+          <span>Syslog</span>
+          <span>PoE</span>
+          <span>Wi-Fi</span>
+        </div>
+
+      </article>
+
+      <!-- PROJET 4 -->
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag">GOUVERNANCE IT</span>
+          <span class="tag tag-cyan">ALTERNANCE</span>
+        </div>
+
+        <h3>Conformité NIS 2 et gouvernance informatique</h3>
+
+        <p>
+          Travaux de documentation et de préparation de livrables
+          autour de la directive NIS 2 : fiches de synthèse,
+          politique de mots de passe, procédures d'onboarding,
+          inventaire informatique et documentation technique.
+        </p>
+
+        <div class="tech-list">
+          <span>NIS 2</span>
+          <span>Gouvernance</span>
+          <span>Documentation</span>
+          <span>Procédures</span>
+        </div>
+
+      </article>
+
+    </div>
+
+    <div class="project-more">
+      <a
+        href="Tableau-E4-Jonathan.pdf"
+        class="btn btn-secondary"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Consulter mon tableau de synthèse E4 ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+<!-- LABORATOIRE INFORMATIQUE -->
+<section id="laboratoire" class="section section-alt">
+  <div class="container">
+
+    <p class="section-kicker">04 / EXPÉRIMENTATION</p>
+
+    <h2 class="section-title">Laboratoire informatique</h2>
+
+    <p class="section-description">
+      Un espace destiné à présenter progressivement mes
+      expérimentations personnelles et mes futurs projets techniques.
+    </p>
+
+    <div class="about-card">
+
+      <h3>Projets et expérimentations à venir</h3>
+
+      <p>
+        Cette section sera enrichie au fur et à mesure de mes
+        réalisations personnelles.
+      </p>
+
+      <p>
+        Les sujets envisagés comprennent notamment les réseaux,
+        la virtualisation, Windows Server, Active Directory,
+        Linux, PowerShell et la supervision informatique.
+      </p>
+
+      <p>
+        Les projets seront présentés ici uniquement après leur
+        réalisation effective.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PARCOURS -->
+<section id="parcours" class="section">
+  <div class="container">
+
+    <p class="section-kicker">05 / ÉVOLUTION</p>
+
+    <h2 class="section-title">Mon parcours</h2>
+
+    <p class="section-description">
+      Ma formation et mon évolution dans le domaine informatique.
+    </p>
+
+    <div class="timeline">
+
+      <article class="timeline-item">
+
+        <span class="timeline-dot"></span>
+
+        <div class="timeline-content">
+
+          <span class="tag tag-cyan">FORMATION</span>
+
+          <h3>
+            BTS Services Informatiques aux Organisations
+          </h3>
+
+          <p>
+            Option SISR — Solutions d'infrastructure,
+            systèmes et réseaux.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="timeline-item">
+
+        <span class="timeline-dot"></span>
+
+        <div class="timeline-content">
+
+          <span class="tag tag-cyan">
+            EXPÉRIENCE PROFESSIONNELLE
+          </span>
+
+          <h3>Alternance dans le domaine informatique</h3>
+
+          <p>
+            Participation à des projets d'administration systèmes,
+            réseaux, cybersécurité et infrastructures informatiques.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- VEILLE TECHNOLOGIQUE -->
+<section id="veille" class="section section-alt">
+  <div class="container">
+
+    <p class="section-kicker">06 / ACTUALITÉS</p>
+
+    <h2 class="section-title">Veille technologique</h2>
+
+    <p class="section-description">
+      Suivi des évolutions technologiques et des enjeux
+      de sécurité des infrastructures informatiques.
+    </p>
+
+    <div class="grid-2">
+
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag tag-cyan">CYBERSÉCURITÉ</span>
+        </div>
+
+        <h3>Cybersécurité et directive NIS 2</h3>
+
+        <p>
+          Suivi des évolutions réglementaires européennes
+          et de leurs conséquences sur la sécurité des systèmes
+          d'information des organisations.
+        </p>
+
+      </article>
+
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag tag-cyan">INFRASTRUCTURE IT</span>
+        </div>
+
+        <h3>Sécurisation des infrastructures réseau</h3>
+
+        <p>
+          Veille autour de la segmentation VLAN, des pare-feu,
+          des équipements réseau et des bonnes pratiques
+          de sécurisation des infrastructures professionnelles.
+        </p>
+
+      </article>
+
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag tag-cyan">MICROSOFT 365</span>
+        </div>
+
+        <h3>Écosystème Microsoft et sécurité Cloud</h3>
+
+        <p>
+          Suivi des fonctionnalités Microsoft 365, de la sécurité
+          des comptes, de la gestion des identités et des
+          bonnes pratiques d'administration.
+        </p>
+
+      </article>
+
+      <article class="project-card">
+
+        <div class="project-header">
+          <span class="tag tag-cyan">VIDÉOSURVEILLANCE</span>
+        </div>
+
+        <h3>Vidéosurveillance IP et sécurité</h3>
+
+        <p>
+          Suivi des technologies de vidéosurveillance IP,
+          des caméras réseau, des équipements PoE et des
+          enjeux de cybersécurité associés.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container contact-box">
+
+    <p class="section-kicker">07 / CONTACT</p>
+
+    <h2 class="section-title">Prenons contact</h2>
+
+    <p>
+      Vous souhaitez échanger sur mon parcours, mes compétences
+      ou une opportunité professionnelle ?
+      N'hésitez pas à me contacter.
+    </p>
+
+    <div class="hero-actions">
+
+      <a
+        href="mailto:jdahmoun19@gmail.com"
+        class="btn btn-primary"
+      >
+        M'envoyer un email
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/jonathan-dahmoun-04b68a39b"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-secondary"
+      >
+        LinkedIn ↗
+      </a>
+
+      <a
+        href="https://github.com/Jonathandmn"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-secondary"
+      >
+        GitHub ↗
+      </a>
+
+    </div>
+
+  </div>
+</section>
+</main>
+  
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container">
+
+    <p>
+      © <span id="current-year">2026</span>
+      Jonathan DAHMOUN. Tous droits réservés.
+    </p>
+
+    <div class="footer-links">
+
+      <a
+        href="https://github.com/Jonathandmn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/jonathan-dahmoun-04b68a39b"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+
+      <a href="mentions-legales.html">
+        Mentions légales
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT : MENU HAMBURGER -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const menuToggle = document.getElementById("menu-toggle");
+  const navMenu = document.getElementById("nav-menu");
+
+  if (!menuToggle || !navMenu) {
+    return;
+  }
+
+  const navLinks = navMenu.querySelectorAll("a");
+
+  // OUVRIR LE MENU
+  function openMenu() {
+
+    navMenu.classList.add("open");
+    menuToggle.classList.add("active");
+
+    menuToggle.setAttribute("aria-expanded", "true");
+    menuToggle.setAttribute("aria-label", "Fermer le menu");
+
+  }
+
+  // FERMER LE MENU
+  function closeMenu() {
+
+    navMenu.classList.remove("open");
+    menuToggle.classList.remove("active");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+
+  }
+
+  // CLIC SUR LE BOUTON HAMBURGER
+  menuToggle.addEventListener("click", function () {
+
+    const isOpen =
+      menuToggle.getAttribute("aria-expanded") === "true";
+
+    if (isOpen) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
+
+  });
+
+  // FERMETURE APRÈS SÉLECTION D'UNE RUBRIQUE
+  navLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+      closeMenu();
+    });
+
+  });
+
+  // FERMETURE AVEC LA TOUCHE ÉCHAP
+  document.addEventListener("keydown", function (event) {
+
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+
+  });
+
+  // FERMETURE LORS DU RETOUR EN MODE ORDINATEUR
+  window.addEventListener("resize", function () {
+
+    if (window.innerWidth > 700) {
+      closeMenu();
+    }
+
+  });
+
+  // ANNÉE AUTOMATIQUE
+  const yearElement = document.getElementById("current-year");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+
+});
+</script>
 
 </body>
 </html>

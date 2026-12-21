@@ -21,26 +21,41 @@
 <body>
 
   <!-- NAVIGATION -->
-  <header class="navbar">
-    <div class="container nav-content">
 
-      <a href="#accueil" class="logo">
-        JONATHAN<span>.</span>
-      </a>
+<header class="navbar">
+  <div class="container nav-content">
 
-      <nav aria-label="Navigation principale">
-        <ul class="nav-links">
-          <li><a href="#apropos">À propos</a></li>
-          <li><a href="#competences">Compétences</a></li>
-          <li><a href="#projets">Projets</a></li>
-          <li><a href="#parcours">Parcours</a></li>
-          <li><a href="#veille">Veille</a></li>
-          <li><a href="#contact" class="btn-nav">Me contacter</a></li>
-        </ul>
-      </nav>
+    <a href="#accueil" class="logo">
+      JONATHAN<span>.</span>
+    </a>
 
-    </div>
-  </header>
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      aria-label="Ouvrir le menu"
+      aria-expanded="false"
+      aria-controls="nav-menu"
+      type="button"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-menu" aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#contact" class="btn-nav">Me contacter</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
 
 
   <main>

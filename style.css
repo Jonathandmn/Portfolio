@@ -953,4 +953,14 @@ a {
         margin-top: 5px;
     }
 }
+@media (max-width: 700px) {
+    .menu-toggle {
+        position: relative;
+        z-index: 1002;
+        pointer-events: auto;
+    }
 
+    .nav-content nav.open {
+        display: block !important;
+    }
+}
